@@ -9,7 +9,7 @@ Corte congelado de diciembre de 2026 (primer corte del informe). Datos del catá
 
 | Archivo | Fecha de corte | Filas | Notas |
 |---|---|---:|---|
-| `datos-2026-12.csv` | 2026-12-17 | 82 | Corte congelado: no se recalcula cuando cambia el catálogo. |
+| `datos-2026-12.csv` | 2026-12-17 | 81 | Corte congelado (82 líneas con cabecera): no se recalcula cuando cambia el catálogo. |
 
 El sitio publica además una descarga «actual» que se recalcula con el catálogo: https://calcix.net/observatorio/datos.csv (no forma parte de este corte congelado).
 

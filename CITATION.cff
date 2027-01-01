@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Si usas estos datos, cita este repositorio (Calcix y la fecha de corte o de consulta)."
+type: dataset
+title: "Calcix — datos abiertos: Observatorio de tasas publicadas y tasas legales de referencia (México, Colombia y Perú)"
+authors:
+  - name: "Calcix"
+repository-code: "https://github.com/calcixnet/calcix"
+url: "https://calcix.net/observatorio/"
+version: "2027-01"
+date-released: "2027-01-01"
+license: CC-BY-4.0
+keywords:
+  - prestamos en linea
+  - Mexico
+  - Colombia
+  - Peru
+  - tasas de interes
+  - tasas legales
+  - datos abiertos
+  - open data
