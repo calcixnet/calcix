@@ -1,0 +1,82 @@
+bloque,pais,moneda,metrica,valor,porcentaje,conteo,total
+corte,,,Datos del catálogo al,17 dic 2026,,,
+cobertura,México,MXN,Ofertas rastreadas,49,,,
+cobertura,México,MXN,Opciones de marca,46,,,
+divulgacion,México,MXN,Publica monto,,85,39,46
+divulgacion,México,MXN,Publica plazo,,85,39,46
+divulgacion,México,MXN,Publica tasa principal,,80,37,46
+divulgacion,México,MXN,Publica tasa estándar,,72,33,46
+divulgacion,México,MXN,Texto legal de 80+ caracteres,,54,25,46
+divulgacion,México,MXN,Resumen editorial del catálogo,,83,38,46
+divulgacion,México,MXN,Total de opciones de marca,,,,46
+montos,México,MXN,Mínimo,5000,,,
+montos,México,MXN,Cuartil 1,12000,,,
+montos,México,MXN,Mediana,25000,,,
+montos,México,MXN,Cuartil 3,37500,,,
+montos,México,MXN,Máximo,500000,,,
+montos,México,MXN,Montos publicados,39,,,
+plazos,México,MXN,Plazos publicados,39,,,
+plazos,México,MXN,Hasta 30 días,,64,25,39
+plazos,México,MXN,31 a 90 días,,18,7,39
+plazos,México,MXN,91 a 365 días,,13,5,39
+plazos,México,MXN,Más de 365 días,,5,2,39
+tasas,México,MXN,Tasa principal publicada en 0%,,15,7,46
+tasas,México,MXN,Tasa principal igual a la estándar,,2,1,46
+tasas,México,MXN,Sin tasa principal publicada,,20,9,46
+tasas,México,MXN,Total de opciones de marca,,,,46
+cobertura,Colombia,COP,Ofertas rastreadas,29,,,
+cobertura,Colombia,COP,Opciones de marca,29,,,
+divulgacion,Colombia,COP,Publica monto,,97,28,29
+divulgacion,Colombia,COP,Publica plazo,,97,28,29
+divulgacion,Colombia,COP,Publica tasa principal,,93,27,29
+divulgacion,Colombia,COP,Publica tasa estándar,,93,27,29
+divulgacion,Colombia,COP,Texto legal de 80+ caracteres,,38,11,29
+divulgacion,Colombia,COP,Resumen editorial del catálogo,,72,21,29
+divulgacion,Colombia,COP,Total de opciones de marca,,,,29
+montos,Colombia,COP,Mínimo,500000,,,
+montos,Colombia,COP,Cuartil 1,2000000,,,
+montos,Colombia,COP,Mediana,2000000,,,
+montos,Colombia,COP,Cuartil 3,3000000,,,
+montos,Colombia,COP,Máximo,10000000,,,
+montos,Colombia,COP,Montos publicados,28,,,
+plazos,Colombia,COP,Plazos publicados,28,,,
+plazos,Colombia,COP,Hasta 30 días,,39,11,28
+plazos,Colombia,COP,31 a 90 días,,4,1,28
+plazos,Colombia,COP,91 a 365 días,,50,14,28
+plazos,Colombia,COP,Más de 365 días,,7,2,28
+tasas,Colombia,COP,Tasa principal publicada en 0%,,10,3,29
+tasas,Colombia,COP,Tasa principal igual a la estándar,,0,0,29
+tasas,Colombia,COP,Sin tasa principal publicada,,7,2,29
+tasas,Colombia,COP,Total de opciones de marca,,,,29
+cobertura,Perú,PEN,Ofertas rastreadas,8,,,
+cobertura,Perú,PEN,Opciones de marca,7,,,
+divulgacion,Perú,PEN,Publica monto,,71,5,7
+divulgacion,Perú,PEN,Publica plazo,,71,5,7
+divulgacion,Perú,PEN,Publica tasa principal,,29,2,7
+divulgacion,Perú,PEN,Publica tasa estándar,,29,2,7
+divulgacion,Perú,PEN,Texto legal de 80+ caracteres,,43,3,7
+divulgacion,Perú,PEN,Resumen editorial del catálogo,,100,7,7
+divulgacion,Perú,PEN,Total de opciones de marca,,,,7
+montos,Perú,PEN,Mínimo,1000,,,
+montos,Perú,PEN,Cuartil 1,1500,,,
+montos,Perú,PEN,Mediana,5000,,,
+montos,Perú,PEN,Cuartil 3,50000,,,
+montos,Perú,PEN,Máximo,2000000,,,
+montos,Perú,PEN,Montos publicados,5,,,
+plazos,Perú,PEN,Plazos publicados,5,,,
+plazos,Perú,PEN,Hasta 30 días,,80,4,5
+plazos,Perú,PEN,31 a 90 días,,20,1,5
+plazos,Perú,PEN,91 a 365 días,,0,0,5
+plazos,Perú,PEN,Más de 365 días,,0,0,5
+tasas,Perú,PEN,Tasa principal publicada en 0%,,0,0,7
+tasas,Perú,PEN,Tasa principal igual a la estándar,,14,1,7
+tasas,Perú,PEN,Sin tasa principal publicada,,71,5,7
+tasas,Perú,PEN,Total de opciones de marca,,,,7
+higiene,,,Ofertas mostradas en el catálogo,86,,,
+higiene,,,Opciones de marca,82,,,
+higiene,,,Registros duplicados agrupados,4,,,
+higiene,,,Valores fuera de rango descartados,3,,,
+higiene,,,Fichas de oferta con noindex,23,,,
+higiene,,,Fichas noindex por duplicado de marca,4,,,
+higiene,,,Fichas noindex por hechos idénticos,3,,,
+higiene,,,Fichas noindex por datos limitados o sin señal propia,16,,,
